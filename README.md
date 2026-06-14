@@ -86,8 +86,8 @@ C  ·  Sistemas embarcados  ·  Protocolos IoT (MQTT)
 <div align="center">
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/di_files)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu@email.com)
-[![Site do Projeto](https://img.shields.io/badge/Projeto_Além_do_Horizonte-111827?style=for-the-badge&logo=github&logoColor=39ff14)](https://alem-do-horizonte-ifg.github.io)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](difab25@gmail.com)
+[![Site do Projeto](https://img.shields.io/badge/Projeto_Além_do_Horizonte-111827?style=for-the-badge&logo=github&logoColor=39ff14)](https://alem-do-horizonte-ifg.github.io/.github/)
 
 </div>
 
