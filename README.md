@@ -18,17 +18,17 @@
 
 Olá! Sou o **D1e-g0** — estudante de Engenharia de Controle e Automação no **Instituto Federal de Goiás (IFG)**, Campus Goiânia.
 
-Vivo entre circuitos e código: automatizando coisas, mexendo em Linux embarcado, montando sistemas de IoT e, vez ou outra, transformando TV Boxes piratas apreendidas em servidores de verdade para a ciência. É sério.
+Quero aprender a mexer de tudo um pouco!
 
-Atualmente sou bolsista de iniciação científica no [**Projeto Além do Horizonte**](https://alem-do-horizonte-ifg.github.io) — uma parceria com a Anatel e a PRF que dá uma segunda vida a aparelhos apreendidos, transformando-os em computadores Linux e nós de borda para IoT.
+Participante do projeto de iniciação científica no [**Projeto Além do Horizonte**](https://alem-do-horizonte-ifg.github.io) — uma parceria com a Anatel e a PRF que dá uma segunda vida a aparelhos apreendidos, transformando-os em computadores Linux /  sistemas de IoT / transformando TV Boxes piratas apreendidas em servidores de verdade para a ciência.
 
-> *"Toda automação suficientemente avançada é indistinguível de mágica."*
+> *"Não existe automação sem medição."*
 
 ---
 
 ## 🛠️ Stack
 
-> Não é uma lista exaustiva. Só o que eu realmente uso.
+> Um pouco do que já fiz:
 
 **Embarcados & Sistemas**
 ```
